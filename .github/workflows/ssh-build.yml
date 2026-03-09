@@ -1,0 +1,14 @@
+name: SSH Build PixelOS
+on: 
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Terminalni yoqish
+        uses: mxschmitt/action-tmate@v3
+        timeout-minutes: 360
